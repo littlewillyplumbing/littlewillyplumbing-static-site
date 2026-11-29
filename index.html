@@ -2,11 +2,17 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Drain Cleaning in Washington County, WI | Little Willy’s</title>
   <meta name="description" content="Same-day drain cleaning, hydro jetting & camera inspections in Germantown and Washington County, WI. Open 24 hours for emergencies. Call (262) 336-7174." />
   <meta property="og:title" content="Little Willy's Drain Cleaning" />
   <meta property="og:description" content="Drain cleaning • Hydro jetting • Camera inspections • Sewer liner quotes • Preventive maintenance" />
+  <meta property="og:image" content="https://www.littlewillysdraincleaning.com/truck-jetter.jpg" />
+  <meta name="theme-color" content="#111111" />
+  <link rel="icon" href="logo-small.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&display=swap" />
   <link rel="stylesheet" href="styles.css" />
 
   <!-- LocalBusiness structured data (helps Google). -->
@@ -15,12 +21,14 @@
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Little Willy's Drain Cleaning",
+    "image": "https://www.littlewillysdraincleaning.com/truck-jetter.jpg",
+    "logo": "https://www.littlewillysdraincleaning.com/logo-small.webp",
     "telephone": "+1-262-336-7174",
     "email": "littlewillysdrains@gmail.com",
     "address": {"@type": "PostalAddress", "addressLocality": "Germantown", "addressRegion": "WI", "addressCountry": "US"},
     "areaServed": ["Germantown", "Menomonee Falls", "Richfield", "Jackson", "West Bend", "Washington County, WI"],
     "openingHours": "Mo-Su 00:00-23:59",
-    "url": "https://littlewillysdraincleaning.com"
+    "url": "https://www.littlewillysdraincleaning.com"
   }
   </script>
 </head>
@@ -28,103 +36,130 @@
 <body>
   <header>
     <div class="topbar">
-      <a class="brand" href="index.html" aria-label="Little Willy's Drain Cleaning">
-        <img
-          class="nav-logo"
-          src="https://raw.githubusercontent.com/littlewillyplumbing/littlewillyplumbing-static-site/main/logo2.png"
-          alt="Little Willy's Drain Cleaning logo"
-        />
-        <span class="brand-name">Little Willy's Drain Cleaning</span>
+      <a class="brand" href="index.html" aria-label="Little Willy's Drain Cleaning home">
+        <img src="logo-small.webp" alt="Little Willy's Drain Cleaning" width="384" height="351" />
       </a>
-      <a class="top-cta" href="tel:+12623367174">Call (262) 336-7174</a>
+      <nav class="nav" aria-label="Pages">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="photos.html">Job Photos</a>
+      </nav>
+      <a class="btn" href="tel:+12623367174">Call (262) 336-7174</a>
     </div>
-    <nav class="subnav" aria-label="Pages">
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="photos.html">Job Photos</a>
-    </nav>
   </header>
 
-  <main class="wrap">
-    <div class="hero-media">
-      <img
-        src="truck-jetter.jpg"
-        alt="Little Willy's Drain Cleaning truck with the hydro jetter and jetting hose reel"
-        loading="eager"
-        decoding="async"
-      />
-    </div>
-
-    <h1>Drain cleaning, done fast and clean.</h1>
-    <p class="lead">
-      Same-day service when possible. Open 24 hours with emergency service available.
-      Serving Germantown, Washington County and surrounding areas.
-    </p>
-
-    <div class="links" aria-label="Primary actions">
-      <a class="pill primary" href="tel:+12623367174">Call</a>
-      <a class="pill" href="sms:+12623367174">Text</a>
-      <a class="pill" href="mailto:littlewillysdrains@gmail.com?subject=Quote%20Request%20-%20Little%20Willy%27s%20Drain%20Cleaning">Email</a>
-    </div>
-    <div class="fine">Fastest quote: text a photo/video + your address.</div>
-
-    <div class="rule"></div>
-
-    <section id="services" aria-label="Services">
-      <h2>Services</h2>
-      <ul>
-        <li><span class="svc">Chemical drain cleaning</span><span class="note">Buildup • slow drains</span></li>
-        <li><span class="svc">Hydro jetting</span><span class="note">Grease • roots • recurring clogs</span></li>
-        <li><span class="svc">Camera inspection</span><span class="note">Find the real issue fast</span></li>
-        <li><span class="svc">Cable / auger cleaning</span><span class="note">Kitchen • bath • main line</span></li>
-        <li><span class="svc">Sewer liner quotes</span><span class="note">Cracked or failing lines</span></li>
-        <li><span class="svc">Preventive maintenance</span><span class="note">Scheduled cleaning • prevent repeats</span></li>
-        <li><span class="svc">Residential &amp; commercial service</span><span class="note">Homes • rentals • businesses</span></li>
-      </ul>
+  <main>
+    <!-- Hero -->
+    <section class="band dark">
+      <div class="wrap hero">
+        <div>
+          <p class="kicker">Germantown &amp; Washington County, WI</p>
+          <h1>Clogged drain? <span class="red">Call Little Willy.</span></h1>
+          <p class="lead">Fast, fair drain cleaning with no upsells and no mess left behind. You talk to William, and William shows up.</p>
+          <a class="phone" href="tel:+12623367174">(262) 336-7174</a>
+          <div class="cta">
+            <a class="btn" href="tel:+12623367174">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+              Call now
+            </a>
+            <a class="btn ghost" href="sms:+12623367174">Text a photo for a quote</a>
+          </div>
+          <ul class="facts">
+            <li>Open 24 hours</li>
+            <li>Same-day when possible</li>
+            <li>Homes &amp; businesses</li>
+          </ul>
+        </div>
+        <figure class="hero-photo">
+          <img src="truck-jetter.jpg" alt="Little Willy's Drain Cleaning truck with the hydro jetter and jetting hose reel" width="240" height="320" />
+        </figure>
+      </div>
     </section>
 
-    <div class="rule"></div>
-
-    <section id="about" class="about" aria-label="About">
-      <h2>About Little Willy's Drain Cleaning</h2>
-      <p>I'm William, aka Little Willy, and I run Little Willy's Drain Cleaning out of Germantown, WI.</p>
-      <p>I started this business for a simple reason: I was tired of seeing people get hit with a huge bill for a simple clog. No upsells, no confusing jargon, no mess left behind. Just straightforward drain work that actually works.</p>
-      <p>I answer my own phone, I show up myself, and I treat your house like it's my own. Whether it's a slow kitchen sink, a shower standing in water, a toilet that won't flush, or a main sewer line that's completely backed up, I've got the equipment to clear it and get you flowing again.</p>
-
-      <h3>What I do</h3>
-      <ul>
-        <li><span class="svc">Kitchen &amp; bathroom drains</span></li>
-        <li><span class="svc">Main line &amp; sewer cleaning</span></li>
-        <li><span class="svc">Hydro jetting</span></li>
-        <li><span class="svc">Camera inspections</span></li>
-        <li><span class="svc">Emergency clogs &amp; backups</span></li>
-      </ul>
-
-      <p style="margin-top:16px">I'm local, I work fast, and I charge fair. Serving Germantown, Menomonee Falls, Richfield, Jackson, West Bend, and the rest of Washington County.</p>
-      <p class="sign-off">If water isn't going where it should, call Little Willy.</p>
+    <!-- Services -->
+    <section id="services" class="band paper">
+      <div class="wrap">
+        <h2>Services</h2>
+        <p>Every job starts with finding what's actually wrong, then fixing it with the right tool, at a fair price you hear before the work starts.</p>
+        <div class="grid">
+          <article class="card"><h3>Cable / auger cleaning</h3><p>Snaking for kitchen and bath sinks, tubs, showers, toilets and main lines. The go-to fix for most clogs.</p></article>
+          <article class="card"><h3>Hydro jetting</h3><p>High-pressure water scours grease, sludge and roots off the pipe walls, so clogs stop coming back.</p></article>
+          <article class="card"><h3>Camera inspection</h3><p>A camera down the line shows exactly what's causing the problem. You see what I see.</p></article>
+          <article class="card"><h3>Chemical drain cleaning</h3><p>Professional treatments for buildup and slow drains, used where a treatment is the right fix.</p></article>
+          <article class="card"><h3>Sewer liner quotes</h3><p>Cracked or failing sewer line? Get a straight quote for lining it instead of digging up the yard.</p></article>
+          <article class="card"><h3>Preventive maintenance</h3><p>Scheduled cleaning for lines that keep backing up, so you're not calling in an emergency.</p></article>
+          <article class="card wide"><h3>Residential &amp; commercial</h3><p>Houses, rentals, restaurants, shops and other businesses. Same honest work, same fair pricing.</p></article>
+        </div>
+      </div>
     </section>
 
-    <div class="rule"></div>
-
-    <section aria-label="Basics">
-      <h2>Basics</h2>
-      <div class="row"><span class="k">Service area</span><span class="v">Washington County, WI + nearby</span></div>
-      <div class="row"><span class="k">Response time</span><span class="v">Same day available</span></div>
-      <div class="row"><span class="k">Hours</span><span class="v">24 hours (emergency)</span></div>
-      <div class="row"><span class="k">Warranty</span><span class="v">1 yr parts/labor • 6 mo drains</span></div>
-      <div class="row"><span class="k">Payment</span><span class="v">Card / cash / check</span></div>
+    <!-- Basics -->
+    <section class="band">
+      <div class="wrap">
+        <h2>The basics</h2>
+        <dl class="basics">
+          <div><dt>Hours</dt><dd>Open 24 hours</dd></div>
+          <div><dt>Response</dt><dd>Same day when possible</dd></div>
+          <div><dt>Service area</dt><dd>Washington County + nearby</dd></div>
+          <div><dt>Warranty</dt><dd>1 yr parts &amp; labor · 6 mo on drain cleaning</dd></div>
+          <div><dt>Payment</dt><dd>Card, cash or check</dd></div>
+        </dl>
+      </div>
     </section>
 
-    <footer>
-      <span>© <span id="year"></span> Little Willy's Drain Cleaning</span>
-      <span>(262) 336-7174 • littlewillysdrains@gmail.com</span>
-    </footer>
+    <!-- About -->
+    <section id="about" class="band paper">
+      <div class="wrap about">
+        <img class="mascot" src="logo-small.webp" alt="Little Willy mascot logo" width="384" height="351" loading="lazy" />
+        <div>
+          <h2>About Little Willy's Drain Cleaning</h2>
+          <p>I'm William, aka Little Willy, and I run Little Willy's Drain Cleaning out of Germantown, WI.</p>
+          <p>I started this business for a simple reason: I was tired of seeing people get hit with a huge bill for a simple clog. No upsells, no confusing jargon, no mess left behind. Just straightforward drain work that actually works.</p>
+          <p>I answer my own phone, I show up myself, and I treat your house like it's my own. Whether it's a slow kitchen sink, a shower standing in water, a toilet that won't flush, or a main sewer line that's completely backed up, I've got the equipment to clear it and get you flowing again.</p>
+
+          <h3>What I do</h3>
+          <ul class="chips">
+            <li>Kitchen &amp; bathroom drains</li>
+            <li>Main line &amp; sewer cleaning</li>
+            <li>Hydro jetting</li>
+            <li>Camera inspections</li>
+            <li>Emergency clogs &amp; backups</li>
+          </ul>
+
+          <p>I'm local, I work fast, and I charge fair. Serving:</p>
+          <ul class="chips">
+            <li>Germantown</li><li>Menomonee Falls</li><li>Richfield</li><li>Jackson</li><li>West Bend</li><li>All of Washington County</li>
+          </ul>
+          <p class="sign-off">If water isn't going where it should, call Little Willy.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="band dark closing">
+      <div class="wrap">
+        <h2>Drain backed up right now?</h2>
+        <p>Call any time, day or night, or text a photo of the problem with your address for the fastest quote.</p>
+        <div class="cta">
+          <a class="btn" href="tel:+12623367174">Call (262) 336-7174</a>
+          <a class="btn ghost" href="sms:+12623367174">Text a photo</a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <div class="mobilebar" aria-label="Mobile actions">
+  <footer>
+    <div class="wrap">
+      <span><strong>Little Willy's Drain Cleaning</strong><br />Germantown, WI · Washington County</span>
+      <span><a href="tel:+12623367174">(262) 336-7174</a><br /><a href="mailto:littlewillysdrains@gmail.com">littlewillysdrains@gmail.com</a></span>
+      <span>© <span id="year"></span> Little Willy's Drain Cleaning</span>
+    </div>
+  </footer>
+
+  <div class="mobilebar" aria-label="Quick contact">
     <div class="inner">
-      <a class="mbtn primary" href="tel:+12623367174">Call</a>
-      <a class="mbtn" href="sms:+12623367174">Text</a>
+      <a class="btn" href="tel:+12623367174">Call now</a>
+      <a class="btn ghost" href="sms:+12623367174">Text</a>
     </div>
   </div>
 
