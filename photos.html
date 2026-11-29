@@ -3,6 +3,21 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <!-- Google tag (gtag.js) - Google Ads AW-17979037513 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17979037513"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17979037513');
+
+    // "Phone call lead" conversion: fire when someone taps a Call link,
+    // not on page load (every visit would otherwise count as a lead).
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest && e.target.closest('a[href^="tel:"]');
+      if (link) gtag('event', 'conversion', {'send_to': 'AW-17979037513/1CKNCKWs0rgdEMmuif1C'});
+    });
+  </script>
   <title>Job Site Photos | Little Willy’s Drain Cleaning</title>
   <meta name="description" content="Photos from Little Willy's Drain Cleaning jobs in Germantown and Washington County, WI. Call (262) 336-7174." />
   <meta name="theme-color" content="#111111" />
