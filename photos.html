@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Job Site Photos | Little Willy’s Drain Cleaning</title>
+  <meta name="description" content="Photos from Little Willy's Drain Cleaning jobs in Germantown and Washington County, WI. Call (262) 336-7174." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <div class="topbar">
+      <a class="brand" href="index.html" aria-label="Little Willy's Drain Cleaning">
+        <img
+          class="nav-logo"
+          src="https://raw.githubusercontent.com/littlewillyplumbing/littlewillyplumbing-static-site/main/logo2.png"
+          alt="Little Willy's Drain Cleaning logo"
+        />
+        <span class="brand-name">Little Willy's Drain Cleaning</span>
+      </a>
+      <a class="top-cta" href="tel:+12623367174">Call (262) 336-7174</a>
+    </div>
+    <nav class="subnav" aria-label="Pages">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#about">About</a>
+      <a href="photos.html" aria-current="page">Job Photos</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <h1>Job site photos</h1>
+    <p class="lead">Real jobs from around Germantown and Washington County.</p>
+
+    <!--
+      TO ADD A PHOTO: upload the image to the repo, then copy one <figure> block
+      below and change the src, the alt text (what's in the photo) and the caption.
+    -->
+    <div class="gallery">
+      <figure>
+        <img src="truck-jetter.jpg" alt="Little Willy's truck with the hydro jetter and jetting hose reel" loading="lazy" />
+        <figcaption>The truck and hydro jetter, ready to roll.</figcaption>
+      </figure>
+      <figure>
+        <img src="jetter-reel.jpg" alt="Hydro jetter and jetting hose reel next to the work truck" loading="lazy" />
+        <figcaption>The jetter that clears grease, sludge and roots.</figcaption>
+      </figure>
+    </div>
+    <p class="fine">More job photos coming soon.</p>
+
+    <div class="rule"></div>
+
+    <h2>Need a drain cleared?</h2>
+    <div class="links">
+      <a class="pill primary" href="tel:+12623367174">Call (262) 336-7174</a>
+      <a class="pill" href="sms:+12623367174">Text a photo</a>
+    </div>
+
+    <footer>
+      <span>© <span id="year"></span> Little Willy's Drain Cleaning</span>
+      <span>(262) 336-7174 • littlewillysdrains@gmail.com</span>
+    </footer>
+  </main>
+
+  <div class="mobilebar" aria-label="Mobile actions">
+    <div class="inner">
+      <a class="mbtn primary" href="tel:+12623367174">Call</a>
+      <a class="mbtn" href="sms:+12623367174">Text</a>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
